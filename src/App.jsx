@@ -80,7 +80,6 @@ function App() {
   return (
     <main className="app-shell">
       <header className="app-header">
-        <span className="eyebrow">Workshop · useEffect + useMemo</span>
         <h1>⏱️ Seguimiento de Tareas</h1>
         <p className="app-subtitle">
           Agrega tareas con su duración y observa el tiempo total. El reloj obliga a
@@ -160,12 +159,7 @@ function App() {
         </div>
       </section>
 
-      <p className="nota-hooks">
-        Abre la consola del navegador: verás «Calculando tiempo total...» solo al agregar
-        o eliminar tareas. Aunque el reloj re-renderiza cada segundo, <code>useMemo</code>{' '}
-        no vuelve a calcular porque <code>tareas</code> no cambió. En desarrollo,{' '}
-        <code>StrictMode</code> puede mostrar el mensaje duplicado.
-      </p>
+
     </main>
   )
 }
